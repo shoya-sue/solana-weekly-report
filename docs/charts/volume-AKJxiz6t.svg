@@ -22,11 +22,29 @@
   <line x1="60" y1="340" x2="740" y2="340" stroke="#e0e0e0" stroke-width="1" opacity="0.5"/>
   
   <!-- Lines -->
-  <polyline points="60,340" fill="none" stroke="#10b981" stroke-width="2"/>
-  <polyline points="60,340" fill="none" stroke="#ef4444" stroke-width="2"/>
+  <polyline points="60,340 173.33333333333331,340 286.66666666666663,340 400,340 513.3333333333333,340 626.6666666666666,340 740,340" fill="none" stroke="#10b981" stroke-width="2"/>
+  <polyline points="60,340 173.33333333333331,340 286.66666666666663,340 400,340 513.3333333333333,340 626.6666666666666,340 740,340" fill="none" stroke="#ef4444" stroke-width="2"/>
   <circle cx="60" cy="340" r="4" fill="#10b981"/>
   <circle cx="60" cy="340" r="4" fill="#ef4444"/>
-  <text x="60" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 60 360)">12-18</text>
+  <text x="60" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 60 360)">12-19</text>
+  <circle cx="173.33333333333331" cy="340" r="4" fill="#10b981"/>
+  <circle cx="173.33333333333331" cy="340" r="4" fill="#ef4444"/>
+  <text x="173.33333333333331" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 173.33333333333331 360)">12-20</text>
+  <circle cx="286.66666666666663" cy="340" r="4" fill="#10b981"/>
+  <circle cx="286.66666666666663" cy="340" r="4" fill="#ef4444"/>
+  <text x="286.66666666666663" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 286.66666666666663 360)">12-21</text>
+  <circle cx="400" cy="340" r="4" fill="#10b981"/>
+  <circle cx="400" cy="340" r="4" fill="#ef4444"/>
+  <text x="400" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 400 360)">12-22</text>
+  <circle cx="513.3333333333333" cy="340" r="4" fill="#10b981"/>
+  <circle cx="513.3333333333333" cy="340" r="4" fill="#ef4444"/>
+  <text x="513.3333333333333" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 513.3333333333333 360)">12-23</text>
+  <circle cx="626.6666666666666" cy="340" r="4" fill="#10b981"/>
+  <circle cx="626.6666666666666" cy="340" r="4" fill="#ef4444"/>
+  <text x="626.6666666666666" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 626.6666666666666 360)">12-24</text>
+  <circle cx="740" cy="340" r="4" fill="#10b981"/>
+  <circle cx="740" cy="340" r="4" fill="#ef4444"/>
+  <text x="740" y="360" text-anchor="middle" font-size="10" fill="#666" transform="rotate(-45 740 360)">12-25</text>
   
   <!-- Legend -->
   <line x1="650" y1="65" x2="680" y2="65" stroke="#10b981" stroke-width="2"/>
